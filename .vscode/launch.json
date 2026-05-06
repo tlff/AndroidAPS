@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug Android App (Attach)",
+      "request": "attach",
+      "hostName": "localhost",
+      "port": 5005
+    },
+    {
+      "type": "java",
+      "name": "Launch on Device",
+      "request": "launch",
+      "mainClass": "app.aaps.MainApp",
+      "projectName": "app",
+      "vmArgs": "-Djava.compiler=NONE"
+    },
+    {
+      "type": "java",
+      "name": "Debug Unit Tests",
+      "request": "launch",
+      "mainClass": "",
+      "projectName": "app",
+      "testMethods": [
+        "${testClass}",
+        "${testMethod}"
+      ]
+    }
+  ]
+}

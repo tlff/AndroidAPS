@@ -32,7 +32,8 @@ dependencies {
     api(libs.androidx.room)
     api(libs.androidx.room.runtime)
     api(libs.androidx.room.rxjava3)
-    api(libs.com.github.guepardoapps.kulid)
+    // Temporarily commented out due to JitPack connectivity issues
+    // api(libs.com.github.guepardoapps.kulid)
 
     androidTestImplementation(project(":shared:tests"))
     testImplementation(project(":shared:tests"))

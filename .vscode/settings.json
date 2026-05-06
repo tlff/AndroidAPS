@@ -1,0 +1,42 @@
+{
+  // Java 配置
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "C:\\Users\\96101\\.jdks\\ms-21.0.10",
+      "default": true
+    }
+  ],
+  // Android SDK 路径
+  "android.sdk.path": "E:\\androidSDK",
+  // Gradle 配置
+  "java.import.gradle.wrapper.enabled": true,
+  "java.gradle.animation.enabled": false,
+  "java.format.enabled": true,
+  // Kotlin 配置
+  "kotlin.compiler.jvmTarget": "21",
+  "kotlin.languageServer.enabled": true,
+  // 编辑器配置
+  "java.saveActions.organizeImports": true,
+  "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": false,
+  // 文件关联
+  "files.associations": {
+    "*.gradle.kts": "groovy",
+    "*.kt": "kotlin",
+    "*.kts": "kotlin"
+  },
+  // 代码分析
+  "java.codeGeneration.generateComments": false,
+  "java.autobuild.enabled": false,
+  // Git 配置
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  // 终端配置
+  "terminal.integrated.env.windows": {
+    "JAVA_HOME": "C:\\Users\\96101\\.jdks\\ms-21.0.10"
+  },
+  "java.configuration.updateBuildConfiguration": "disabled"
+}

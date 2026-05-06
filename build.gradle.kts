@@ -4,6 +4,13 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 buildscript {
     repositories {
+        // 阿里云镜像源
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        maven { url = uri("https://maven.aliyun.com/repository/central") }
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
+        maven { url = uri("https://maven.aliyun.com/repository/gradle-plugin") }
+
+        // 官方仓库作为回退
         mavenCentral()
         google()
     }
@@ -32,9 +39,17 @@ plugins {
 
 allprojects {
     repositories {
+        // 阿里云镜像源
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        maven { url = uri("https://maven.aliyun.com/repository/central") }
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
+
+        // JitPack 原始仓库（用于 GitHub 项目打包）
+        maven("https://jitpack.io")
+
+        // 官方仓库作为回退
         mavenCentral()
         google()
-        maven("https://jitpack.io")
     }
     tasks.withType<KotlinCompile>().configureEach {
         compilerOptions {

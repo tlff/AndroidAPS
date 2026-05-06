@@ -1,0 +1,95 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "gradle: build",
+      "type": "shell",
+      "command": "./gradlew.bat",
+      "args": ["build"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "gradle: assembleFullDebug",
+      "type": "shell",
+      "command": "./gradlew.bat",
+      "args": ["assembleFullDebug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "gradle: installFullDebug",
+      "type": "shell",
+      "command": "./gradlew.bat",
+      "args": ["installFullDebug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "gradle: test",
+      "type": "shell",
+      "command": "./gradlew.bat",
+      "args": ["testFullDebugUnitTest"],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "gradle: clean",
+      "type": "shell",
+      "command": "./gradlew.bat",
+      "args": ["clean"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "gradle: ktlintFormat",
+      "type": "shell",
+      "command": "./gradlew.bat",
+      "args": ["ktlintFormat"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "gradle: ktlintCheck",
+      "type": "shell",
+      "command": "./gradlew.bat",
+      "args": ["ktlintCheck"],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "gradle: wrapper",
+      "type": "shell",
+      "command": "gradle",
+      "args": ["wrapper"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "adb: devices",
+      "type": "shell",
+      "command": "adb",
+      "args": ["devices"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "adb: logcat",
+      "type": "shell",
+      "command": "adb",
+      "args": ["logcat"],
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
